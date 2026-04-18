@@ -1,0 +1,3 @@
+Projeyi bilgisayarda başlatmak için: Proje, Visual Studio Code gibi bir kod editöründe açılarak terminal kısmında "npm install" komutu çalıştırılır, işlem tamamlandıktan sonra "npm run dev" komutu ile proje başlatılır.
+
+Projenin internetteki haline ulaşılabilir adres: https://kurustan-milyona.vercel.app
